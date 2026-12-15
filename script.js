@@ -16,24 +16,54 @@ function calculateScore() {
       return;
     }
 
-    total += Number(field.value);
+    const score = Number(field.value);
+
+    if (score < 0 || score > 20) {
+      alert("Әр критерий бойынша 0–20 аралығында ұпай таңдаңыз!");
+      field.focus();
+      return;
+    }
+
+    total += score;
   }
 
   let grade = "";
   let feedback = "";
 
-  if (total >= 9) {
-    grade = "Өте жақсы ✨";
-    feedback = "Тамаша нәтиже! Студент тапсырманы жоғары деңгейде орындады.";
-  } else if (total >= 7) {
-    grade = "Жақсы 👍";
+  if (total >= 95) {
+    grade = "Өте жақсы (A) ✨";
+    feedback =
+      "Тамаша нәтиже! Студент тапсырманы өте жоғары деңгейде орындады.";
+  } else if (total >= 90) {
+    grade = "Өте жақсы (A−) ✨";
+    feedback = "Өте жақсы! Жұмыс барлық талапқа сай орындалған.";
+  } else if (total >= 85) {
+    grade = "Жақсы (B+)";
+    feedback = "Жақсы нәтиже! Студент тақырыпты жақсы меңгерген.";
+  } else if (total >= 80) {
+    grade = "Жақсы (B)";
     feedback = "Жақсы жұмыс! Кейбір тұстарын жетілдіруге болады.";
-  } else if (total >= 5) {
-    grade = "Қанағаттанарлық";
-    feedback = "Негізгі талаптар орындалған. Жұмысты толықтыру қажет.";
+  } else if (total >= 75) {
+    grade = "Жақсы (B−)";
+    feedback = "Жұмыс жақсы орындалған, бірақ әлі де толықтыру қажет.";
+  } else if (total >= 70) {
+    grade = "Жақсы (C+)";
+    feedback = "Негізгі талаптар орындалған. Жұмысты жақсарту ұсынылады.";
+  } else if (total >= 65) {
+    grade = "Қанағаттанарлық (C)";
+    feedback = "Тақырыптың негізгі бөлігі меңгерілген.";
+  } else if (total >= 60) {
+    grade = "Қанағаттанарлық (C−)";
+    feedback = "Нәтиже қанағаттанарлық. Кейбір бөлімдерді толықтыру қажет.";
+  } else if (total >= 55) {
+    grade = "Қанағаттанарлық (D+)";
+    feedback = "Тақырыпты қайталап, жұмысты жетілдіру ұсынылады.";
+  } else if (total >= 50) {
+    grade = "Қанағаттанарлық (D)";
+    feedback = "Минималды талаптар орындалған. Қосымша дайындық қажет.";
   } else {
-    grade = "Қосымша жұмыс қажет";
-    feedback = "Тақырыпты қайта қарап, тапсырманы жетілдіру ұсынылады.";
+    grade = "Қанағаттанарлықсыз (F)";
+    feedback = "Тапсырма талапқа сай орындалмаған. Жұмысты қайта қарау қажет.";
   }
 
   document.getElementById("resultName").textContent = name;
@@ -45,7 +75,7 @@ function calculateScore() {
   result.classList.remove("hidden");
 
   setTimeout(() => {
-    document.getElementById("progressBar").style.width = total * 10 + "%";
+    document.getElementById("progressBar").style.width = total + "%";
   }, 100);
 
   result.scrollIntoView({

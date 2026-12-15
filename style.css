@@ -675,3 +675,55 @@ footer > span {
     gap: 15px;
   }
 }
+
+/* 100-point grading scale */
+
+.scale-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.scale-card {
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 20px;
+}
+
+.scale-card strong {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.scale-card span {
+  font-size: 14px;
+}
+
+/* Assessment result */
+
+.result-score strong {
+  font-size: 42px;
+}
+
+.progress-bar {
+  transition: width 0.8s ease;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+  .scale-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .scale-grid {
+    grid-template-columns: 1fr;
+  }
+}

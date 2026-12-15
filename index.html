@@ -40,7 +40,7 @@
         </div>
         <div class="floating-card card-two"><span>✦</span> Smart Education</div>
         <div class="floating-card card-three">
-          10/10 <small>MAX SCORE</small>
+          100/100 <small>MAX SCORE</small>
         </div>
       </div>
     </section>
@@ -87,7 +87,8 @@
       <div class="section-label">02 / EVALUATION SYSTEM</div>
       <h2>Бағалау критерийлері</h2>
       <p class="section-desc">
-        Жұмыс 5 критерий бойынша бағаланады. Әр критерийдің ең жоғары ұпайы — 2.
+        Жұмыс 5 критерий бойынша бағаланады. Әр критерийдің ең жоғары ұпайы — 20
+        балл. Жалпы ең жоғары нәтиже — 100 балл.
       </p>
 
       <div class="criteria-list">
@@ -95,55 +96,55 @@
           <div class="criteria-num">01</div>
           <div>
             <h3>Тақырыпты ашуы</h3>
-            <p>2 — тақырып толық ашылған.</p>
-            <p>1 — тақырып жартылай ашылған.</p>
+            <p>20 — тақырып толық ашылған.</p>
+            <p>10 — тақырып жартылай ашылған.</p>
             <p>0 — тақырып ашылмаған.</p>
           </div>
-          <span class="max-point">/ 2</span>
+          <span class="max-point">/ 20</span>
         </div>
 
         <div class="criteria-item">
           <div class="criteria-num">02</div>
           <div>
             <h3>Ақпараттың дұрыстығы</h3>
-            <p>2 — ақпарат нақты әрі дұрыс.</p>
-            <p>1 — аздаған қателер бар.</p>
+            <p>20 — ақпарат нақты әрі дұрыс.</p>
+            <p>10 — аздаған қателер бар.</p>
             <p>0 — ақпарат дұрыс емес.</p>
           </div>
-          <span class="max-point">/ 2</span>
+          <span class="max-point">/ 20</span>
         </div>
 
         <div class="criteria-item">
           <div class="criteria-num">03</div>
           <div>
             <h3>Мысалдар келтіруі</h3>
-            <p>2 — 3 немесе одан көп мысал.</p>
-            <p>1 — 1–2 мысал.</p>
+            <p>20 — 3 немесе одан көп мысал.</p>
+            <p>10 — 1–2 мысал.</p>
             <p>0 — мысал келтірілмеген.</p>
           </div>
-          <span class="max-point">/ 2</span>
+          <span class="max-point">/ 20</span>
         </div>
 
         <div class="criteria-item">
           <div class="criteria-num">04</div>
           <div>
             <h3>Цифрлық құралды қолдануы</h3>
-            <p>2 — платформаны тиімді қолданған.</p>
-            <p>1 — шектеулі қолданған.</p>
+            <p>20 — платформаны тиімді қолданған.</p>
+            <p>10 — шектеулі қолданған.</p>
             <p>0 — цифрлық құрал қолданылмаған.</p>
           </div>
-          <span class="max-point">/ 2</span>
+          <span class="max-point">/ 20</span>
         </div>
 
         <div class="criteria-item">
           <div class="criteria-num">05</div>
           <div>
             <h3>Презентация сапасы</h3>
-            <p>2 — дизайны мен құрылымы талапқа сай.</p>
-            <p>1 — кейбір кемшіліктер бар.</p>
+            <p>20 — дизайны мен құрылымы талапқа сай.</p>
+            <p>10 — кейбір кемшіліктер бар.</p>
             <p>0 — талапқа сай емес.</p>
           </div>
-          <span class="max-point">/ 2</span>
+          <span class="max-point">/ 20</span>
         </div>
       </div>
     </section>
@@ -152,7 +153,8 @@
       <div class="section-label">03 / AUTOMATIC GRADING</div>
       <h2>Автоматты бағалау</h2>
       <p class="section-desc">
-        Студенттің жұмысын тексеріп, әр критерийге сәйкес ұпай таңда.
+        Студенттің жұмысын тексеріп, әр критерийге сәйкес 0–20 аралығында ұпай
+        таңда.
       </p>
 
       <div class="assessment-box">
@@ -161,56 +163,66 @@
 
         <div class="score-header">
           <h3>Бағалау парағы</h3>
-          <span>ӘР КРИТЕРИЙ / 2 ҰПАЙ</span>
+          <span>ӘР КРИТЕРИЙ / 20 БАЛЛ</span>
         </div>
 
         <div class="score-row">
           <label for="score1">01. Тақырыпты ашуы</label>
           <select id="score1" class="score">
-            <option value="">Ұпай таңда</option>
-            <option value="0">0 — Орындалмаған</option>
-            <option value="1">1 — Жартылай</option>
-            <option value="2">2 — Толық</option>
+            <option value="">Ұпай таңдаңыз</option>
+            <option value="0">0 балл</option>
+            <option value="5">5 балл</option>
+            <option value="10">10 балл</option>
+            <option value="15">15 балл</option>
+            <option value="20">20 балл</option>
           </select>
         </div>
 
         <div class="score-row">
           <label for="score2">02. Ақпараттың дұрыстығы</label>
           <select id="score2" class="score">
-            <option value="">Ұпай таңда</option>
-            <option value="0">0 — Орындалмаған</option>
-            <option value="1">1 — Жартылай</option>
-            <option value="2">2 — Толық</option>
+            <option value="">Ұпай таңдаңыз</option>
+            <option value="0">0 балл</option>
+            <option value="5">5 балл</option>
+            <option value="10">10 балл</option>
+            <option value="15">15 балл</option>
+            <option value="20">20 балл</option>
           </select>
         </div>
 
         <div class="score-row">
           <label for="score3">03. Мысалдар келтіруі</label>
           <select id="score3" class="score">
-            <option value="">Ұпай таңда</option>
-            <option value="0">0 — Орындалмаған</option>
-            <option value="1">1 — Жартылай</option>
-            <option value="2">2 — Толық</option>
+            <option value="">Ұпай таңдаңыз</option>
+            <option value="0">0 балл</option>
+            <option value="5">5 балл</option>
+            <option value="10">10 балл</option>
+            <option value="15">15 балл</option>
+            <option value="20">20 балл</option>
           </select>
         </div>
 
         <div class="score-row">
           <label for="score4">04. Цифрлық құралды қолдануы</label>
           <select id="score4" class="score">
-            <option value="">Ұпай таңда</option>
-            <option value="0">0 — Орындалмаған</option>
-            <option value="1">1 — Жартылай</option>
-            <option value="2">2 — Толық</option>
+            <option value="">Ұпай таңдаңыз</option>
+            <option value="0">0 балл</option>
+            <option value="5">5 балл</option>
+            <option value="10">10 балл</option>
+            <option value="15">15 балл</option>
+            <option value="20">20 балл</option>
           </select>
         </div>
 
         <div class="score-row">
           <label for="score5">05. Презентация сапасы</label>
           <select id="score5" class="score">
-            <option value="">Ұпай таңда</option>
-            <option value="0">0 — Орындалмаған</option>
-            <option value="1">1 — Жартылай</option>
-            <option value="2">2 — Толық</option>
+            <option value="">Ұпай таңдаңыз</option>
+            <option value="0">0 балл</option>
+            <option value="5">5 балл</option>
+            <option value="10">10 балл</option>
+            <option value="15">15 балл</option>
+            <option value="20">20 балл</option>
           </select>
         </div>
 
@@ -226,7 +238,7 @@
             </div>
             <div class="result-score">
               <strong id="totalScore">0</strong>
-              <span>/ 10</span>
+              <span>/ 100</span>
             </div>
           </div>
 
@@ -245,24 +257,52 @@
 
     <section class="scale-section">
       <div class="section-label">04 / GRADING SCALE</div>
-      <h2>Бағалау шкаласы</h2>
+      <h2>100 балдық бағалау шкаласы</h2>
 
       <div class="scale-grid">
         <div class="scale-card">
-          <strong>9–10</strong>
-          <span>Өте жақсы</span>
+          <strong>95–100</strong>
+          <span>Өте жақсы (A)</span>
         </div>
         <div class="scale-card">
-          <strong>7–8</strong>
-          <span>Жақсы</span>
+          <strong>90–94</strong>
+          <span>Өте жақсы (A−)</span>
         </div>
         <div class="scale-card">
-          <strong>5–6</strong>
-          <span>Қанағаттанарлық</span>
+          <strong>85–89</strong>
+          <span>Жақсы (B+)</span>
         </div>
         <div class="scale-card">
-          <strong>0–4</strong>
-          <span>Қосымша жұмыс қажет</span>
+          <strong>80–84</strong>
+          <span>Жақсы (B)</span>
+        </div>
+        <div class="scale-card">
+          <strong>75–79</strong>
+          <span>Жақсы (B−)</span>
+        </div>
+        <div class="scale-card">
+          <strong>70–74</strong>
+          <span>Жақсы (C+)</span>
+        </div>
+        <div class="scale-card">
+          <strong>65–69</strong>
+          <span>Қанағаттанарлық (C)</span>
+        </div>
+        <div class="scale-card">
+          <strong>60–64</strong>
+          <span>Қанағаттанарлық (C−)</span>
+        </div>
+        <div class="scale-card">
+          <strong>55–59</strong>
+          <span>Қанағаттанарлық (D+)</span>
+        </div>
+        <div class="scale-card">
+          <strong>50–54</strong>
+          <span>Қанағаттанарлық (D)</span>
+        </div>
+        <div class="scale-card">
+          <strong>0–49</strong>
+          <span>Қанағаттанарлықсыз (F)</span>
         </div>
       </div>
     </section>
